@@ -1,0 +1,28 @@
+{
+  "nome": "Drakengard 2",
+  "serial": "SLUS-21373",
+  "elf": "SLUS_213.73",
+  "cd_root": "",
+  "exe": "drakengard2.exe",
+  "icone_capa": "https://otavix-launcher.otavix-launcher-servidor.workers.dev/v1/arquivos/arte/drakengard-2/capa.png",
+  "iso_sha1": [
+    "655410a4ea84bc4501fe508aa8e01be7b7c0314a"
+  ],
+  "elf_sha1": [
+    "17b982ee72c7ff7d922d05576555c5c0dd0aebb6"
+  ],
+  "versao": "americana, SLUS-21373",
+  "ambiente": {
+    "PS2X_VU1_NATIVO": "1",
+    "PS2X_GS_THREAD": "1",
+    "PS2X_MTVU": "0",
+    "PS2X_GS_FILA": "65536",
+    "PS2X_MTVU_FILA": "2048",
+    "PS2X_GS_THREADS": "4",
+    "PS2X_GS_GIRO": "0",
+    "PS2X_RELOGIO_REAL": "1",
+    "PS2X_ESTADOS": "1",
+    "PS2X_MC_SIO2": "1",
+    "PS2X_GIF_RETOMA_END": "0"
+  }
+}
