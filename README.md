@@ -65,7 +65,7 @@ FPS de jogo, no motor publicado, sem a resolução interna (1x). **Só colocamos
 | **PC 1** | Ryzen 7 9800X3D | RTX 5080 | ~60 no capítulo 1 (medição curta) |
 | **PC 2** | Core i5-11400F | RX 9060 XT | não medido |
 | **Notebook** | Core i5-10300H (4/8) | GTX 1650 | não medido |
-| **Portátil** | Legion Go S (Linux) | Radeon 780M | roda pelo Proton: ~30 no capítulo 1, 60 nos menus (motor 0.1.41) |
+| **Portátil** | Legion Go S (Linux) | Radeon 780M | roda pelo Proton: 21 a 28 no capítulo 1, com limite de 10 W |
 
 ## Problemas conhecidos
 
@@ -128,7 +128,7 @@ Depois de atualizar o port, `gerar.cmd -RefazerDe 3` baixa o motor novo, retradu
 
 A **native PC port** of *Drakengard 2* (PlayStation 2, 2006) made by **static recompilation** with the project's own PS2 engine. **Work in progress**, playable in our tests with engine 0.1.40 (intro, menus, chapter 1 scenes and the tutorial dungeon, save states).
 
-**Platforms:** Windows 10/11, and Linux / SteamOS through Proton at the same stage (in development; tested with GE-Proton 11, other Proton versions may work but were not tested; install it in Steam, then generate with `scripts/linux/gerar.sh --iso <your ISO>` and play with `jogar.sh`; on a Linux handheld (Legion Go S): about 30 in chapter 1, 60 in the menus). Performance is listed only where we measured it (see the table above); machines not listed are not measured yet. **Easiest: the [Otavix Launcher](https://github.com/otavix010/otavix-launcher/releases/latest).**
+**Platforms:** Windows 10/11, and Linux / SteamOS through Proton at the same stage (in development; tested with GE-Proton 11, other Proton versions may work but were not tested; install it in Steam, then generate with `scripts/linux/gerar.sh --iso <your ISO>` and play with `jogar.sh`; on a Linux handheld (Legion Go S): 21 to 28 in chapter 1 at 10 W). Performance is listed only where we measured it (see the table above); machines not listed are not measured yet. **Easiest: the [Otavix Launcher](https://github.com/otavix010/otavix-launcher/releases/latest).**
 
 **Bring your own game**: no game code or data here, only the function map (addresses) and translation settings. You need the **US** release (SLUS-21373, Redump "Drakengard 2 (USA)") as an **.iso**. Install Visual Studio 2022 Build Tools with C++ and CMake (commands above), download this repository to a path without spaces, double-click **`gerar.cmd`** (it checks your ISO, extracts the disc files, downloads the prebuilt engine package (no Git needed), translates the game code on your PC and builds it, in 5 to 30 minutes), then play with **`jogar.cmd`**.
 
